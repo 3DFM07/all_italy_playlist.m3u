@@ -1,0 +1,43 @@
+#EXTM3U
+
+# ===== RAI =====
+#EXTINF:-1 group-title="Italy | General",RAI 1
+https://iptv-org.github.io/iptv/streams/it/rai1.m3u8
+#EXTINF:-1 group-title="Italy | General",RAI 2
+https://iptv-org.github.io/iptv/streams/it/rai2.m3u8
+#EXTINF:-1 group-title="Italy | General",RAI 3
+https://iptv-org.github.io/iptv/streams/it/rai3.m3u8
+#EXTINF:-1 group-title="Italy | News",RAI News 24
+https://iptv-org.github.io/iptv/streams/it/rainews24.m3u8
+#EXTINF:-1 group-title="Italy | Sports",RAI Sport
+https://iptv-org.github.io/iptv/streams/it/raisport.m3u8
+
+# ===== MEDIASET =====
+#EXTINF:-1 group-title="Italy | General",Canale 5
+https://iptv-org.github.io/iptv/streams/it/canale5.m3u8
+#EXTINF:-1 group-title="Italy | General",Italia 1
+https://iptv-org.github.io/iptv/streams/it/italia1.m3u8
+#EXTINF:-1 group-title="Italy | General",Rete 4
+https://iptv-org.github.io/iptv/streams/it/rete4.m3u8
+#EXTINF:-1 group-title="Italy | News",TGCOM24
+https://iptv-org.github.io/iptv/streams/it/tgcom24.m3u8
+
+# ===== DISCOVERY / SKY FREE =====
+#EXTINF:-1 group-title="Italy | Documentary",DMAX Italia
+https://iptv-org.github.io/iptv/streams/it/dmax.m3u8
+#EXTINF:-1 group-title="Italy | Documentary",Real Time Italia
+https://iptv-org.github.io/iptv/streams/it/realtime.m3u8
+#EXTINF:-1 group-title="Italy | Documentary",Nove
+https://iptv-org.github.io/iptv/streams/it/nove.m3u8
+
+# ===== LOCAL / OTHER =====
+#EXTINF:-1 group-title="Italy | Local",La7
+https://iptv-org.github.io/iptv/streams/it/la7.m3u8
+#EXTINF:-1 group-title="Italy | Local",TV8 Italia
+https://iptv-org.github.io/iptv/streams/it/tv8.m3u8
+#EXTINF:-1 group-title="Italy | Music",Radio Italia TV
+https://iptv-org.github.io/iptv/streams/it/radioitaliatv.m3u8
+
+# ===== SPORTS (LIMITED FREE) =====
+#EXTINF:-1 group-title="Italy | Sports",Sportitalia
+https://iptv-org.github.io/iptv/streams/it/sportitalia.m3u8
